@@ -1,0 +1,900 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="no-js">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="王莉｜空间规划视觉叙事——独立视觉外脑，面向规划设计院、EOD总包、自然资源局/林草局与高校课题组。GIS保精准，Blender/AE做电影级地形与动态叙事，PPT完成权威缝合。">
+  <meta name="theme-color" content="#0E1512">
+  <title>王莉｜空间规划视觉叙事 · 独立视觉外脑</title>
+  <link rel="icon" href="assets/svg/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.classList.replace('no-js', 'js');</script>
+</head>
+<body>
+
+<!-- SVG 符号：四角锁定框 / 十字准星（内联，可改 stroke 与 dasharray） -->
+<svg class="sprite" aria-hidden="true" focusable="false">
+  <symbol id="i-corners" viewBox="0 0 200 200"><path d="M2 40V2h38M160 2h38v38M198 160v38h-38M40 198H2v-38" fill="none"/><path d="M2 100h12M186 100h12M100 2v12M100 186v12" fill="none"/></symbol>
+  <symbol id="i-cross" viewBox="0 0 200 200"><path d="M100 82v36M82 100h36" fill="none"/><circle cx="100" cy="100" r="3.5" fill="currentColor" stroke="none"/></symbol>
+</svg>
+
+<!-- ===== 固定层：顶栏 64px ===== -->
+<header class="site-header" id="site-header">
+  <div class="site-header__inner">
+    <a class="brand" href="#hero" aria-label="回到顶部：王莉｜空间规划视觉叙事">
+      <span class="brand__mono">WL</span><span class="brand__sep">/</span><span class="brand__name">空间规划视觉叙事</span>
+    </a>
+    <nav class="site-nav" id="site-nav" aria-label="主导航">
+      <a href="#why">护城河</a>
+      <a href="#work">高光作品</a>
+      <a href="#services">服务矩阵</a>
+      <a href="#process">合作流程</a>
+      <a href="#contact">发起诊断</a>
+    </nav>
+    <button class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="打开菜单">
+      <span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- 固定层：右下轻 CTA（滚动到 06，不弹窗） -->
+<a class="fab" href="#contact" aria-label="预约视觉诊断，跳转到联系区块">
+  <span class="fab__dot" aria-hidden="true"></span>预约视觉诊断
+</a>
+
+<!-- 固定层：右侧章节进度细线 -->
+<nav class="rail" id="rail" aria-label="章节进度">
+  <a href="#hero" aria-label="01 序章"><span>01 序章</span></a>
+  <a href="#why" aria-label="02 护城河"><span>02 护城河</span></a>
+  <a href="#work" aria-label="03 作战室"><span>03 作战室</span></a>
+  <a href="#services" aria-label="04 服务矩阵"><span>04 服务矩阵</span></a>
+  <a href="#process" aria-label="05 交付流程"><span>05 交付流程</span></a>
+  <a href="#contact" aria-label="06 发起诊断"><span>06 发起诊断</span></a>
+</nav>
+
+<main>
+
+<!-- =====================================================================
+     01｜序章 · 我是谁（100vh，data-steps=1）
+     替换点：#hero-title / #hero-tagline / #hero-intro / #hero-tags；视频 assets/video/hero_loop.mp4
+====================================================================== -->
+<section class="chapter chapter--hero" id="hero" data-steps="1" data-step="0" aria-labelledby="hero-title">
+  <div class="stage">
+    <div class="layer-bg">
+      <img class="bg-img" src="assets/img/hero_poster.webp" alt="" width="1920" height="1080" decoding="async">
+      <div class="bg-zoom">
+        <video class="hero-video" autoplay muted loop playsinline preload="auto" poster="assets/img/hero_poster.webp"
+               aria-label="三维地形等高线静音循环动画（示例占位，待替换）" data-video="hero" data-play="view">
+          <source src="assets/video/hero_loop.mp4" type="video/mp4">
+          您的浏览器不支持视频，已显示静态地形图。
+        </video>
+      </div>
+      <div class="scrim scrim--hero" aria-hidden="true"></div>
+      <div class="vignette" aria-hidden="true"></div>
+    </div>
+    <div class="layer-mark" aria-hidden="true">
+      <svg class="lock lock--hero" viewBox="0 0 200 200"><use href="#i-corners"/><use class="lock__x" href="#i-cross"/></svg>
+      <p class="hud hud--tl">TERRAIN · LOOP · MUTED</p>
+      <p class="hud hud--tr">1920×1080 · H.264 · 10s</p>
+    </div>
+    <div class="layer-info">
+      <div class="hero__main">
+        <p class="eyebrow anim a-fade" id="hero-eyebrow">空间规划视觉叙事<span class="eyebrow__sub">独立视觉外脑 · 政企 / 生态修复 / 国土空间规划</span></p>
+        <h1 class="hero__title anim a-wipe" id="hero-title"><span class="hero__name">王莉</span><span class="hero__bar" aria-hidden="true">｜</span><span class="hero__role">空间规划视觉叙事</span></h1>
+        <p class="hero__tagline anim a-track" id="hero-tagline">我把国土空间规划的系统逻辑，翻译成评审一眼信服的决胜蓝图。</p>
+        <div class="hero__intro anim a-up d-4" id="hero-intro">
+          <p id="hero-intro-1">北京中大型设计院 5 年，从总规到详规全域全流程；备考北大国土空间规划研究生，沉淀数十万字学科系统架构。</p>
+          <p id="hero-intro-2">拒绝“PPT美工”式排版。GIS 保精准，Blender / AE 做电影级地形与动态叙事，PPT 完成权威缝合。</p>
+        </div>
+      </div>
+      <ul class="hero__tags anim-group" id="hero-tags" aria-label="履历标签">
+        <li class="anim a-up">5年规划设计院</li>
+        <li class="anim a-up">全国竞赛第一 / 第六视觉操盘</li>
+        <li class="anim a-up">国家级生态修复申报视觉呈现</li>
+      </ul>
+      <div class="hero__actions anim a-up d-7">
+        <a class="btn btn--gold-line" href="#work">查看 S 级高光</a>
+        <a class="btn btn--ghost" href="#contact">发起项目诊断</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =====================================================================
+     02｜护城河（320vh，data-steps=3）：系统思维 → 技术护城河 → 高光战绩
+     替换点：#why-lead / #card-sys #card-tech #card-record / #sop / #dna / #compare
+====================================================================== -->
+<section class="chapter chapter--why" id="why" data-steps="3" data-step="0" style="--chapter-h:320vh" aria-labelledby="why-title">
+  <div class="stage">
+    <div class="layer-bg">
+      <div class="world">
+        <img class="bg-img" src="assets/img/s02_sandbox.webp" alt="" width="2560" height="1440" loading="lazy" decoding="async">
+        <svg class="grid" viewBox="0 0 1000 600" preserveAspectRatio="none" data-step-item="2" aria-hidden="true">
+          <path d="M125 0v600M250 0v600M375 0v600M500 0v600M625 0v600M750 0v600M875 0v600M0 150h1000M0 300h1000M0 450h1000" pathLength="100"/>
+          <path d="M120 430C200 360 260 380 330 320C420 250 520 330 600 290C700 240 780 300 900 250" pathLength="100"/>
+          <path d="M160 520C260 470 330 480 420 430C520 380 640 430 760 380C840 350 900 370 960 330" pathLength="100"/>
+        </svg>
+        <div class="sweep" aria-hidden="true"></div>
+      </div>
+      <div class="scrim scrim--why" aria-hidden="true"></div>
+      <div class="vignette" aria-hidden="true"></div>
+    </div>
+    <div class="layer-mark" aria-hidden="true">
+      <svg class="lock" viewBox="0 0 200 200" data-step-item="1" style="--hx:62%;--hy:40%;--hs:250px"><use href="#i-corners"/><use class="lock__x" href="#i-cross"/></svg>
+      <svg class="lock" viewBox="0 0 200 200" data-step-item="2" style="--hx:72%;--hy:62%;--hs:320px"><use href="#i-corners"/><use class="lock__x" href="#i-cross"/></svg>
+    </div>
+    <div class="layer-info">
+      <header class="chapter-head anim-group">
+        <p class="eyebrow anim a-fade"><span class="eyebrow__num">02</span>护城河</p>
+        <h2 class="anim a-up" id="why-title">为什么找我</h2>
+        <p class="lead anim a-up" id="why-lead">不是美化，是空间逻辑、技术精准与评审心理的三重缝合。</p>
+      </header>
+
+      <!-- 右上细线 SOP：随滚动从左到右描边 -->
+      <div class="sop" id="sop">
+        <svg class="sop__line" viewBox="0 0 100 2" preserveAspectRatio="none" aria-hidden="true"><path class="sop__base" d="M0 1h100"/><path class="sop__run" d="M0 1h100" pathLength="100"/></svg>
+        <ol class="sop__list">
+          <li><span class="sop__node" aria-hidden="true"></span><strong>叙事重构</strong></li>
+          <li><span class="sop__node" aria-hidden="true"></span><strong>视觉DNA定调</strong></li>
+          <li><span class="sop__node" aria-hidden="true"></span><strong>GIS / Blender 精准</strong></li>
+          <li><span class="sop__node" aria-hidden="true"></span><strong>AI 换皮</strong></li>
+          <li><span class="sop__node" aria-hidden="true"></span><strong>后期缝合</strong></li>
+          <li><span class="sop__node" aria-hidden="true"></span><strong>PPT 交付</strong></li>
+        </ol>
+        <p class="sop__cap" aria-live="off">
+          <span>01 叙事重构：读方案、抓重点，先定评审要记住的一句话。</span>
+          <span>02 视觉DNA定调：色调、质感、形态、光影、透视、字体一次定死。</span>
+          <span>03 GIS / Blender 精准：坐标、边界、高程按数据重建，不凭感觉画。</span>
+          <span>04 AI 换皮：用 AI 批量生成风格一致的光影与材质变体。</span>
+          <span>05 后期缝合：AE 光效、转场、字幕节奏统一。</span>
+          <span>06 PPT 交付：原生可编辑单页，嵌入视频，评审现场稳定播放。</span>
+        </p>
+        <p class="sop__note">六步 SOP · 每一步都有明确产出，方向未确认不进入下一步。</p>
+      </div>
+
+      <!-- 视觉 DNA 六维（Step 2） -->
+      <ul class="dna anim-group" id="dna" data-step-item="2">
+        <li><span class="dna__k">色调</span><span class="dna__v">墨绿 · 岩灰 · 暖金</span><span class="dna__sw" aria-hidden="true"><i style="background:#1F4D3A"></i><i style="background:#D8D4CB"></i><i style="background:#C8A45C"></i></span></li>
+        <li><span class="dna__k">质感</span><span class="dna__v">纸感 · 哑光 · 低饱和</span><span class="dna__sw dna__sw--grain" aria-hidden="true"></span></li>
+        <li><span class="dna__k">形态</span><span class="dna__v">切角 · 边界 · 准星</span><span class="dna__sw" aria-hidden="true"><i class="cut"></i></span></li>
+        <li><span class="dna__k">光影</span><span class="dna__v">低角度 · 长阴影 · 单向光扫</span><span class="dna__sw dna__sw--light" aria-hidden="true"></span></li>
+        <li><span class="dna__k">透视</span><span class="dna__v">正射俯视 · 斜俯 35°</span><span class="dna__sw" aria-hidden="true"><i class="persp"></i></span></li>
+        <li><span class="dna__k">字体</span><span class="dna__v">Heavy 标题 + Mono 标注</span><span class="dna__sw dna__sw--type" aria-hidden="true">Aa</span></li>
+      </ul>
+
+      <!-- 左侧固定信息区：三张证据卡同位替换 -->
+      <div class="why__cards">
+        <article class="evidence" data-step-item="1" id="card-sys">
+          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.5"/><path d="M12 1.5v4M12 18.5v4M1.5 12h4M18.5 12h4"/></svg>
+          <h3>系统思维</h3>
+          <p>从总规到详规的全域全流程训练，把数十万字学科架构压缩成一页逻辑主线。</p>
+          <p>先定叙事，再定版式——评审看到的是结论，不是装饰。</p>
+          <ul class="chips"><li>总规—详规全流程</li><li>政策语境</li><li>专家决策痛点</li></ul>
+        </article>
+        <article class="evidence" data-step-item="2" id="card-tech">
+          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8l9-4.5L21 8l-9 4.5z"/><path d="M3 12.5l9 4.5 9-4.5"/><path d="M3 17l9 4.5 9-4.5"/></svg>
+          <h3>技术护城河</h3>
+          <p>GIS 保坐标与边界精准；Blender / AE 做电影级地形与动态叙事；PPT 原生完成权威缝合。</p>
+          <p>每一张图都能追溯到数据来源，每一个动效都服务于论证。</p>
+          <ul class="chips"><li>GIS 真实坐标</li><li>Blender DEM 地形</li><li>AE 时间重映射</li><li class="is-alt">AI 只做换皮</li></ul>
+        </article>
+        <article class="evidence" data-step-item="3" id="card-record">
+          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 21V3"/><path d="M6 4h12l-3 4 3 4H6"/></svg>
+          <h3>高光战绩</h3>
+          <p>全国竞赛第一 / 第六视觉操盘；国家级生态修复申报视觉呈现。</p>
+          <ul class="stats">
+            <li><span class="stats__n">第一</span><span class="stats__k">全国竞赛</span></li>
+            <li><span class="stats__n">第六</span><span class="stats__k">全国竞赛</span></li>
+            <li><span class="stats__n">国家级</span><span class="stats__k">生态修复申报</span></li>
+          </ul>
+          <p>S / A / B 三级交付体系，按项目分量配置资源。</p>
+        </article>
+      </div>
+
+      <!-- 底部细条对比（Step 3），点开看完整表 -->
+      <div class="strip" id="compare" data-step-item="3">
+        <button class="strip__bar" type="button" aria-expanded="false" aria-controls="compare-panel">
+          <span class="strip__x">普通美工排版<i aria-hidden="true">×</i></span><span class="strip__ok">空间视觉叙事<i aria-hidden="true">✓</i></span><span class="strip__more">展开对比</span>
+        </button>
+        <div class="strip__panel" id="compare-panel" hidden>
+          <p class="strip__note">一句话：一个在排版面，一个在排论证。</p>
+          <table class="compare">
+            <caption class="sr-only">普通美工与王莉的差异对比</caption>
+            <thead><tr><th scope="col">维度</th><th scope="col">普通美工</th><th scope="col" class="is-me">我</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">出发点</th><td>这一页好不好看</td><td>评审能不能一眼信服</td></tr>
+              <tr><th scope="row">依据</th><td>模板与感觉</td><td>空间逻辑 + 数据精准 + 评审心理</td></tr>
+              <tr><th scope="row">工具</th><td>PPT 形状与图库</td><td>GIS 定边界，Blender / AE 做地形与动效，PPT 原生缝合</td></tr>
+              <tr><th scope="row">产出</th><td>单页美化</td><td>可汇报、可申报、可复用的交付体系</td></tr>
+              <tr><th scope="row">边界</th><td>按页计价，改到满意为止</td><td>按交付级别 S / A / B 定义范围、周期与修改轮次</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =====================================================================
+     03｜作战室（600vh，data-steps=5）：固定舞台 + 左侧层级索引
+     替换点：每个 .scene 的名称/说明，与同名弹层 dialog#dlg-*
+====================================================================== -->
+<section class="chapter chapter--work" id="work" data-steps="5" data-step="0" style="--chapter-h:600vh" aria-labelledby="work-title">
+  <div class="stage">
+    <div class="layer-bg" aria-hidden="true"><img class="bg-img" src="assets/img/hero_poster.webp" alt="" width="1920" height="1080" loading="lazy" decoding="async"></div>
+    <header class="chapter-head chapter-head--row">
+      <p class="eyebrow anim a-fade"><span class="eyebrow__num">03</span>作战室</p>
+      <h2 class="anim a-up" id="work-title">高光作品</h2>
+      <p class="lead anim a-up">五个项目，按交付级别 S → A → B 依次登场。画面均已脱敏，当前为本地生成的示例占位，可按路径替换为真实素材。</p>
+    </header>
+
+    <nav class="index" id="case-index" aria-label="案例索引">
+      <div class="index__group">
+        <p class="index__lv"><b>S</b>决胜高光</p>
+        <button class="index__item" type="button" data-step-item="1" data-goto="1"><span class="index__no">S-01</span><span class="index__name">临汾矿山</span></button>
+        <button class="index__item" type="button" data-step-item="2" data-goto="2"><span class="index__no">S-02</span><span class="index__name">包头防沙带</span></button>
+      </div>
+      <div class="index__group">
+        <p class="index__lv"><b>A</b>核心叙事</p>
+        <button class="index__item" type="button" data-step-item="3" data-goto="3"><span class="index__no">A-01</span><span class="index__name">荆江 · 洪湖</span></button>
+        <button class="index__item" type="button" data-step-item="4" data-goto="4"><span class="index__no">A-02</span><span class="index__name">南北盘江</span></button>
+      </div>
+      <div class="index__group">
+        <p class="index__lv"><b>B</b>全案落地</p>
+        <button class="index__item" type="button" data-step-item="5" data-goto="5"><span class="index__no">B-01</span><span class="index__name">吕梁山西麓</span></button>
+      </div>
+      <div class="index__quotes">
+        <!-- 价值短句（原文以省略号结尾，此处为补全示意，请替换为完整原文） -->
+        <blockquote class="index__quote" id="quote-s" data-step-item="1,2">“我不做静态纸面，我做视觉奇观——三维地形、光效与动效，让评审在第一眼就记住项目的分量。”</blockquote>
+        <blockquote class="index__quote" id="quote-a" data-step-item="3,4">“最耗心血的层级——不是排 30 页版，而是把一条逻辑主线钉进每一页，让评审顺着它走到结论。”</blockquote>
+        <blockquote class="index__quote" id="quote-b" data-step-item="5">“死线下的高效装配——用模板体系与规范，在有限时间里交出整齐、不出错的全本。”</blockquote>
+      </div>
+    </nav>
+
+    <div class="deck">
+      <!-- S-01 -->
+      <article class="scene scene--video" id="case-s01" data-step-item="1" aria-labelledby="s01-title">
+        <div class="layer-bg">
+          <img class="bg-img" src="assets/img/s01_poster.webp" alt="" width="1920" height="1080" loading="lazy" decoding="async">
+          <video muted loop playsinline preload="none" poster="assets/img/s01_poster.webp" aria-label="S-01 开场动画：三维地球穿越云层至临汾矿区锁定（静音循环，示例占位）" data-video="s01"><source src="assets/video/s01_linfen_loop.mp4" type="video/mp4"></video>
+        </div>
+        <div class="layer-mark" aria-hidden="true">
+          <svg class="bound" viewBox="0 0 1000 560" preserveAspectRatio="none"><path d="M340 150C430 90 560 110 640 170C720 230 760 330 700 400C640 470 520 470 440 420C360 370 300 300 340 150Z" pathLength="100"/></svg>
+          <svg class="lock" viewBox="0 0 200 200" style="--hx:52%;--hy:50%;--hs:280px"><use href="#i-corners"/><use class="lock__x" href="#i-cross"/></svg>
+          <p class="label" style="--lx:74%;--ly:26%">国家级申报</p>
+          <p class="label" style="--lx:76%;--ly:70%">核心单页</p>
+        </div>
+        <div class="layer-info">
+          <div class="slate">
+            <p class="slate__no">S-01</p>
+            <h3 id="s01-title">《黄河重点生态区·山西临汾历史遗留废弃矿山生态修复实施方案》</h3>
+            <p class="slate__sub">开场与区位锁定 · 15 秒三维地球穿越云层 → 临汾矿区锁定</p>
+            <span class="tag tag--s">S · 决胜高光定制</span>
+          </div>
+          <div class="visual"></div>
+          <div class="meta-bar">
+            <dl class="meta">
+              <div><dt>类型</dt><dd>实施方案 · 开场动画 + 核心单页</dd></div>
+              <div><dt>我的角色</dt><dd>三维开场导演 / 区位动效 / 核心单页视觉</dd></div>
+              <div><dt>脱敏说明</dt><dd>项目名依据公开申报题目引用；画面为示例占位，不含真实坐标、边界与数据。</dd></div>
+            </dl>
+            <button class="btn btn--ghost btn--sm" type="button" data-open="dlg-s01" aria-haspopup="dialog">展开详情</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- S-02 -->
+      <article class="scene scene--video" id="case-s02" data-step-item="2" aria-labelledby="s02-title">
+        <div class="layer-bg">
+          <img class="bg-img" src="assets/img/s02_poster.webp" alt="" width="1920" height="1080" loading="lazy" decoding="async">
+          <video muted loop playsinline preload="none" poster="assets/img/s02_poster.webp" aria-label="S-02 三维沙盘光效动画（静音循环，示例占位）" data-video="s02"><source src="assets/video/s02_baotou_loop.mp4" type="video/mp4"></video>
+        </div>
+        <div class="layer-mark" aria-hidden="true"><div class="sweep"></div></div>
+        <div class="layer-info">
+          <div class="slate">
+            <p class="slate__no">S-02</p>
+            <h3 id="s02-title">《内蒙古北方防沙带（包头市）历史遗留废弃矿山生态修复示范工程》</h3>
+            <p class="slate__sub">三维沙盘与光效主视觉 · Blender DEM 地形沙盘、AE 光扫 / 云层、PPT 原生嵌入</p>
+            <span class="tag tag--s">S · 决胜高光定制</span>
+          </div>
+          <div class="visual">
+            <ul class="metrics">
+              <li>三维 DEM</li><li>光效</li><li>PPT 原生嵌入</li>
+            </ul>
+            <button class="mini-ba" type="button" data-open="dlg-s02" aria-haspopup="dialog" aria-label="放大查看 S-02 前后对比">
+              <img src="assets/img/s02_after.webp" alt="" width="1920" height="1080" loading="lazy" decoding="async">
+              <span class="mini-ba__before"><img src="assets/img/s02_before.webp" alt="" width="1920" height="1080" loading="lazy" decoding="async"></span>
+              <span class="mini-ba__line" aria-hidden="true"></span>
+              <span class="mini-ba__cap">前后对比 · 点击放大</span>
+            </button>
+          </div>
+          <div class="meta-bar">
+            <dl class="meta">
+              <div><dt>类型</dt><dd>示范工程 · 三维沙盘主视觉</dd></div>
+              <div><dt>我的角色</dt><dd>Blender DEM 地形沙盘 / AE 光扫与云层 / PPT 原生嵌入视频</dd></div>
+              <div><dt>脱敏说明</dt><dd>项目名依据公开申报题目引用；沙盘为程序化地形示意，非真实高程。</dd></div>
+            </dl>
+            <button class="btn btn--ghost btn--sm" type="button" data-open="dlg-s02" aria-haspopup="dialog">展开详情</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- A-01 -->
+      <article class="scene" id="case-a01" data-step-item="3" aria-labelledby="a01-title">
+        <div class="layer-bg" aria-hidden="true"></div>
+        <div class="layer-info">
+          <div class="slate">
+            <p class="slate__no">A-01</p>
+            <h3 id="a01-title">《湖北长江荆江段及洪湖流域山水林田湖草沙一体化保护和修复项目》</h3>
+            <p class="slate__sub">30 页核心汇报重构 · 逻辑主线 + 视觉 DNA + 图表</p>
+            <span class="tag tag--a">A · 核心叙事与排版</span>
+          </div>
+          <div class="visual visual--split">
+            <div class="ba-stage" data-ba-stage>
+              <img class="ba-stage__img" src="assets/img/a01_after.webp" alt="A-01 重构后的核心汇报页（示例占位）" width="1920" height="1080" loading="lazy" decoding="async">
+              <div class="ba-stage__before"><img class="ba-stage__img" src="assets/img/a01_before.webp" alt="A-01 原稿截图（示例占位）" width="1920" height="1080" loading="lazy" decoding="async"></div>
+              <div class="ba-stage__handle" role="slider" tabindex="0" aria-label="原稿与重构页对比：左右方向键或拖动调整" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50"></div>
+              <span class="ba-stage__lab ba-stage__lab--l">原稿</span><span class="ba-stage__lab ba-stage__lab--r">重构后</span>
+            </div>
+            <div class="logic">
+              <svg class="logic__svg" viewBox="0 0 12 420" preserveAspectRatio="none" aria-hidden="true"><path d="M6 0v420" pathLength="100"/></svg>
+              <ol class="logic__list">
+                <li><b>痛点</b><span>现状诊断</span></li>
+                <li><b>策略</b><span>目标定位 · 总体格局</span></li>
+                <li><b>成效</b><span>修复任务 · 实施时序 · 保障机制</span></li>
+              </ol>
+            </div>
+          </div>
+          <div class="meta-bar">
+            <dl class="meta">
+              <div><dt>类型</dt><dd>山水工程 · 核心汇报重构</dd></div>
+              <div><dt>我的角色</dt><dd>逻辑梳理 / 视觉 DNA 定调 / 30 页高保真重构 / 图表重构</dd></div>
+              <div><dt>脱敏说明</dt><dd>原稿截图与重构页均为示意，不包含项目真实数据。</dd></div>
+            </dl>
+            <button class="btn btn--ghost btn--sm" type="button" data-open="dlg-a01" aria-haspopup="dialog">展开详情</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- A-02 -->
+      <article class="scene" id="case-a02" data-step-item="4" aria-labelledby="a02-title">
+        <div class="layer-bg" aria-hidden="true"></div>
+        <div class="layer-info">
+          <div class="slate">
+            <p class="slate__no">A-02</p>
+            <h3 id="a02-title">《贵州省南北盘江石漠化区山水林田湖草沙一体化保护和修复工程实施方案》</h3>
+            <p class="slate__sub">视觉 DNA 与图表重构</p>
+            <span class="tag tag--a">A · 核心叙事与排版</span>
+          </div>
+          <div class="visual">
+            <div class="proof">
+              <figure class="proof__card proof__card--wide"><img src="assets/img/a02_dna_board.webp" alt="A-02 视觉 DNA 板（示例占位）" width="1920" height="1080" loading="lazy" decoding="async"><figcaption>视觉 DNA 板 · 色卡 / 字体 / 质感 / 图表规范</figcaption></figure>
+              <figure class="proof__card"><img src="assets/img/a02_page_01.webp" alt="A-02 核心页（示例占位）" width="1920" height="1080" loading="lazy" decoding="async"><figcaption>核心页 · 石漠化治理分区</figcaption></figure>
+              <figure class="proof__card proof__card--chart" data-chart="1">
+                <img src="assets/img/a02_chart01_after.webp" alt="A-02 图表一重构后（示例占位）" width="1600" height="900" loading="lazy" decoding="async">
+                <span class="proof__before"><img src="assets/img/a02_chart01_before.webp" alt="" width="1600" height="900" loading="lazy" decoding="async"></span>
+                <figcaption><i>原稿 → 重构后</i>图表一</figcaption>
+              </figure>
+              <figure class="proof__card proof__card--chart" data-chart="2">
+                <img src="assets/img/a02_chart02_after.webp" alt="A-02 图表二重构后（示例占位）" width="1600" height="900" loading="lazy" decoding="async">
+                <span class="proof__before"><img src="assets/img/a02_chart02_before.webp" alt="" width="1600" height="900" loading="lazy" decoding="async"></span>
+                <figcaption><i>原稿 → 重构后</i>图表二</figcaption>
+              </figure>
+            </div>
+          </div>
+          <div class="meta-bar">
+            <dl class="meta">
+              <div><dt>类型</dt><dd>实施方案 · 视觉 DNA + 图表</dd></div>
+              <div><dt>我的角色</dt><dd>视觉 DNA 定调 / 图表重构 / 核心页</dd></div>
+              <div><dt>脱敏说明</dt><dd>图表数据为示意数值，仅展示重构前后的视觉差异。</dd></div>
+            </dl>
+            <button class="btn btn--ghost btn--sm" type="button" data-open="dlg-a02" aria-haspopup="dialog">展开详情</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- B-01 -->
+      <article class="scene scene--archive" id="case-b01" data-step-item="5" aria-labelledby="b01-title">
+        <div class="layer-bg" aria-hidden="true"></div>
+        <div class="layer-info">
+          <div class="slate">
+            <p class="slate__no">B-01</p>
+            <h3 id="b01-title">《山西省黄河重点生态区吕梁山西麓生态修复工程实施方案》</h3>
+            <p class="slate__sub">全本 60 页标准装配 · 模板体系 + 批量排版 + 重点图表</p>
+            <span class="tag tag--b">B · 全案标准落地</span>
+          </div>
+          <div class="visual">
+            <ul class="files">
+              <li class="file" style="--bx:4.5% 26%"><span>封面</span></li>
+              <li class="file" style="--bx:50% 26%"><span>目录</span></li>
+              <li class="file" style="--bx:95.5% 26%"><span>章节页</span></li>
+              <li class="file" style="--bx:4.5% 74%"><span>现状问题</span></li>
+              <li class="file" style="--bx:50% 74%"><span>投资估算</span></li>
+              <li class="file" style="--bx:95.5% 74%"><span>汇报结束</span></li>
+              <li class="file file--img"><img src="assets/img/b01_table_before.webp" alt="B-01 表格规整前（示例占位）" width="1600" height="900" loading="lazy" decoding="async"><span>表格 · 规整前</span></li>
+              <li class="file file--img"><img src="assets/img/b01_table_after.webp" alt="B-01 表格规整后（示例占位）" width="1600" height="900" loading="lazy" decoding="async"><span>表格 · 规整后</span></li>
+            </ul>
+            <p class="big-labels"><span>60页全本</span><span>死线装配</span><span>规范交付</span></p>
+          </div>
+          <div class="meta-bar">
+            <dl class="meta">
+              <div><dt>类型</dt><dd>实施方案 · 全本标准落地</dd></div>
+              <div><dt>我的角色</dt><dd>模板体系 / 批量排版 / 重点图表美化 / 图文层级梳理</dd></div>
+              <div><dt>脱敏说明</dt><dd>页面拼图为版式示意，不含真实工程内容。</dd></div>
+            </dl>
+            <button class="btn btn--ghost btn--sm" type="button" data-open="dlg-b01" aria-haspopup="dialog">展开详情</button>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- =====================================================================
+     04｜服务矩阵（200vh，data-steps=3）：滚动 / 点击聚焦某一级
+     替换点：#svc-s #svc-a #svc-b / #svc-boundary；交付物清单分散在各卡 .deliv 表中
+====================================================================== -->
+<section class="chapter chapter--services" id="services" data-steps="3" data-step="0" data-dim style="--chapter-h:200vh" aria-labelledby="services-title">
+  <div class="stage">
+    <div class="layer-bg" aria-hidden="true">
+      <div class="fx fx--s" data-step-item="1"><i></i></div>
+      <svg class="fx fx--a" viewBox="0 0 1200 600" preserveAspectRatio="none" data-step-item="2"><path d="M0 150h1200M0 300h1200M0 450h1200M200 0v600M400 0v600M600 0v600M800 0v600M1000 0v600" pathLength="100"/></svg>
+      <div class="fx fx--b" data-step-item="3"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    </div>
+    <div class="layer-info">
+      <header class="chapter-head chapter-head--row anim-group">
+        <p class="eyebrow anim a-fade"><span class="eyebrow__num">04</span>服务矩阵</p>
+        <h2 class="anim a-up" id="services-title">作战场景</h2>
+        <p class="lead anim a-up">按项目分量选择交付级别。级别决定投入、周期与边界。</p>
+      </header>
+
+      <div class="tiers">
+        <article class="tier" data-step-item="1" id="svc-s">
+          <svg class="tier__frame" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><rect x="0.4" y="0.4" width="99.2" height="99.2" pathLength="100"/></svg>
+          <header class="tier__head">
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5L21.5 9 12 21.5 2.5 9z"/><path d="M2.5 9h19M12 2.5L7 9l5 12.5L17 9z"/></svg>
+            <span class="tier__letter">S</span><span class="tier__lv">S 级</span><h3>决胜高光定制</h3>
+          </header>
+          <p class="tier__pos">决胜环节的三维奇观，让评审一眼记住。</p>
+          <dl class="tier__list">
+            <div class="tier__more"><dt>适合场景</dt><dd>评审 / 申报的决胜环节；国家级、省级重点申报；需要“一眼记住”的开场。</dd></div>
+            <div class="tier__more"><dt>可采购服务包</dt><dd>Blender 精准三维地形、AE 光效、高精度沙盘、极致核心单页；8–15 秒开场动画、区位锁定动效。</dd></div>
+            <div class="tier__more"><dt>交付物</dt><dd>PPT 原生单页（2–4 页）+ 嵌入视频（MP4）+ 沙盘图（WebP / PNG）。</dd></div>
+            <div class="tier__more"><dt>边界</dt><dd>周期 2–4 周；不含全本排版；甲方需提供 DEM、坐标与基础资料。</dd></div>
+          </dl>
+          <div class="tier__more table-wrap">
+            <table class="deliv">
+              <caption>交付物清单 · S 级 <small>● 标准　○ 可选 / 简化　— 不含</small></caption>
+              <tbody>
+                <tr><th scope="row">三维地形 / 沙盘主视觉</th><td>●</td></tr>
+                <tr><th scope="row">开场动画（MP4，静音）</th><td>● 8–15s</td></tr>
+                <tr><th scope="row">核心单页（PPT 原生）</th><td>● 2–4 页</td></tr>
+                <tr><th scope="row">逻辑梳理与叙事重构</th><td>●</td></tr>
+                <tr><th scope="row">视觉 DNA 定调</th><td>●</td></tr>
+                <tr><th scope="row">高保真排版页数</th><td>—</td></tr>
+                <tr><th scope="row">全本规范排版</th><td>—</td></tr>
+                <tr><th scope="row">图表重构与数据可视化</th><td>○</td></tr>
+                <tr><th scope="row">修改轮次</th><td>3</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="tier__price">修改 3 轮 · 启动金 50%</p>
+        </article>
+
+        <article class="tier" data-step-item="2" id="svc-a">
+          <svg class="tier__frame" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><rect x="0.4" y="0.4" width="99.2" height="99.2" pathLength="100"/></svg>
+          <header class="tier__head">
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="1.5"/><path d="M3 9h18M9 9v12"/></svg>
+            <span class="tier__letter">A</span><span class="tier__lv">A 级</span><h3>核心叙事与排版</h3>
+          </header>
+          <p class="tier__pos">把一条逻辑主线钉进每一页，让评审顺着它走到结论。</p>
+          <dl class="tier__list">
+            <div class="tier__more"><dt>适合场景</dt><dd>中期汇报、方案比选、实施方案核心章节。</dd></div>
+            <div class="tier__more"><dt>可采购服务包</dt><dd>逻辑梳理、视觉 DNA 定调、20–30 页高保真 PPT、图表重构、数据可视化、核心动效。</dd></div>
+            <div class="tier__more"><dt>交付物</dt><dd>高保真 PPT（20–30 页）+ 视觉 DNA 板 + 图表矢量源文件。</dd></div>
+            <div class="tier__more"><dt>边界</dt><dd>周期 2–3 周；不含三维动画；修改 2 轮。</dd></div>
+          </dl>
+          <div class="tier__more table-wrap">
+            <table class="deliv">
+              <caption>交付物清单 · A 级 <small>● 标准　○ 可选 / 简化　— 不含</small></caption>
+              <tbody>
+                <tr><th scope="row">三维地形 / 沙盘主视觉</th><td>—</td></tr>
+                <tr><th scope="row">开场动画（MP4，静音）</th><td>○ 核心动效</td></tr>
+                <tr><th scope="row">核心单页（PPT 原生）</th><td>●</td></tr>
+                <tr><th scope="row">逻辑梳理与叙事重构</th><td>●</td></tr>
+                <tr><th scope="row">视觉 DNA 定调</th><td>●</td></tr>
+                <tr><th scope="row">高保真排版页数</th><td>● 20–30 页</td></tr>
+                <tr><th scope="row">全本规范排版</th><td>—</td></tr>
+                <tr><th scope="row">图表重构与数据可视化</th><td>●</td></tr>
+                <tr><th scope="row">修改轮次</th><td>2</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="tier__price">修改 2 轮 · 启动金 50%</p>
+        </article>
+
+        <article class="tier" data-step-item="3" id="svc-b">
+          <svg class="tier__frame" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><rect x="0.4" y="0.4" width="99.2" height="99.2" pathLength="100"/></svg>
+          <header class="tier__head">
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="8" height="8" rx="1"/><rect x="13" y="3" width="8" height="8" rx="1"/><rect x="3" y="13" width="8" height="8" rx="1"/><rect x="13" y="13" width="8" height="8" rx="1"/></svg>
+            <span class="tier__letter">B</span><span class="tier__lv">B 级</span><h3>全案标准落地</h3>
+          </header>
+          <p class="tier__pos">死线之下的高效装配，交出整齐、不出错的全本。</p>
+          <dl class="tier__list">
+            <div class="tier__more"><dt>适合场景</dt><dd>实施方案全本、招标文件附件、常规汇报。</dd></div>
+            <div class="tier__more"><dt>可采购服务包</dt><dd>模板体系批量排版、重点图表美化、图文层级梳理、规范 PPT 全本。</dd></div>
+            <div class="tier__more"><dt>交付物</dt><dd>规范 PPT 全本（40–60 页）+ 模板体系 + 图表规范。</dd></div>
+            <div class="tier__more"><dt>边界</dt><dd>周期 1–2 周；不含三维 / 动效；修改 1 轮。</dd></div>
+          </dl>
+          <div class="tier__more table-wrap">
+            <table class="deliv">
+              <caption>交付物清单 · B 级 <small>● 标准　○ 可选 / 简化　— 不含</small></caption>
+              <tbody>
+                <tr><th scope="row">三维地形 / 沙盘主视觉</th><td>—</td></tr>
+                <tr><th scope="row">开场动画（MP4，静音）</th><td>—</td></tr>
+                <tr><th scope="row">核心单页（PPT 原生）</th><td>○ 重点页</td></tr>
+                <tr><th scope="row">逻辑梳理与叙事重构</th><td>○</td></tr>
+                <tr><th scope="row">视觉 DNA 定调</th><td>○ 沿用模板</td></tr>
+                <tr><th scope="row">高保真排版页数</th><td>—</td></tr>
+                <tr><th scope="row">全本规范排版</th><td>● 40–60 页</td></tr>
+                <tr><th scope="row">图表重构与数据可视化</th><td>○ 重点图表</td></tr>
+                <tr><th scope="row">修改轮次</th><td>1</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="tier__price">修改 1 轮 · 启动金 50%</p>
+        </article>
+      </div>
+
+      <aside class="boundary" id="svc-boundary" aria-labelledby="boundary-title">
+        <h3 id="boundary-title">所有级别的共同边界</h3>
+        <ul class="boundary__chips"><li>不教课</li><li>不养团队</li><li>不接纯低价美工</li></ul>
+        <ul class="boundary__list">
+          <li>甲方需提供基础资料，并指定一位决策人确认方向。</li>
+          <li>数据与坐标以甲方 / GIS 为准，不造假；图表均标注来源。</li>
+        </ul>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- =====================================================================
+     05｜交付流程（250vh，data-steps=4）：路径随滚动生长，节点依次亮起
+     替换点：#steps 四步 / #faq 合作守则 / #kickoff-pdf 资料清单下载
+====================================================================== -->
+<section class="chapter chapter--process" id="process" data-steps="4" data-step="0" style="--chapter-h:250vh" aria-labelledby="process-title">
+  <div class="stage">
+    <div class="layer-bg" aria-hidden="true"></div>
+    <div class="layer-info">
+      <header class="chapter-head chapter-head--row anim-group">
+        <p class="eyebrow anim a-fade"><span class="eyebrow__num">05</span>合作流程</p>
+        <h2 class="anim a-up" id="process-title">交付流程 · 合作守则</h2>
+        <p class="lead anim a-up">方向先定，再动手；每一步都有明确产出与确认点。</p>
+      </header>
+
+      <div class="flow">
+        <ol class="flow__cards" id="steps">
+          <li class="node" data-step-item="1" style="--lead:calc(var(--path-h) * .8652)">
+            <svg class="lock node__lock" viewBox="0 0 200 200" aria-hidden="true"><use href="#i-corners"/></svg>
+            <p class="node__no">01</p><h3>深度诊断</h3>
+            <p>0.5–1 天。读资料、明确评审场景与决胜点，出诊断意见与级别建议。</p>
+            <span class="tag">免费</span>
+          </li>
+          <li class="node" data-step-item="2" style="--lead:calc(var(--path-h) * .5848)">
+            <svg class="lock node__lock" viewBox="0 0 200 200" aria-hidden="true"><use href="#i-corners"/></svg>
+            <p class="node__no">02</p><h3>策略打样</h3>
+            <p>3–5 天出 1–2 页样张与视觉 DNA，确认方向。</p>
+            <p class="node__strong"><strong class="badge50">支付 50% 启动金</strong>后启动。</p>
+          </li>
+          <li class="node" data-step-item="3" style="--lead:calc(var(--path-h) * .3217)">
+            <svg class="lock node__lock" viewBox="0 0 200 200" aria-hidden="true"><use href="#i-corners"/></svg>
+            <p class="node__no">03</p><h3>全案装配</h3>
+            <p>按级别推进；每周同步一次进度；数据与坐标以甲方 / GIS 为准。</p>
+          </li>
+          <li class="node" data-step-item="4" style="--lead:calc(var(--path-h) * .0857)">
+            <svg class="lock node__lock" viewBox="0 0 200 200" aria-hidden="true"><use href="#i-corners"/></svg>
+            <p class="node__no">04</p><h3>交付汇报</h3>
+            <p>支付尾款后交付；远程讲解一次；提供播放与嵌入说明。</p>
+          </li>
+        </ol>
+        <div class="flow__path" aria-hidden="true">
+          <svg viewBox="0 0 1296 230" preserveAspectRatio="none">
+            <path class="flow__base" d="M0 230C25.5 224.8 72.5 214.9 153 199C233.5 183.1 373 155.3 483 134.5C593 113.7 703 93.1 813 74C923 54.9 1062.5 32 1143 19.7C1223.5 7.4 1270.5 3.3 1296 0"/>
+            <path class="flow__run" d="M0 230C25.5 224.8 72.5 214.9 153 199C233.5 183.1 373 155.3 483 134.5C593 113.7 703 93.1 813 74C923 54.9 1062.5 32 1143 19.7C1223.5 7.4 1270.5 3.3 1296 0" pathLength="100"/>
+          </svg>
+          <span class="dot" data-step-item="1" style="--dx:11.8%;--dy:86.52%"></span>
+          <span class="dot" data-step-item="2" style="--dx:37.3%;--dy:58.48%"></span>
+          <span class="dot" data-step-item="3" style="--dx:62.7%;--dy:32.17%"></span>
+          <span class="dot" data-step-item="4" style="--dx:88.2%;--dy:8.57%"></span>
+        </div>
+      </div>
+
+      <div class="process-grid">
+        <div class="process-grid__faq" id="faq">
+          <h3>合作守则</h3>
+          <details class="faq" open>
+            <summary>资料保密与脱敏<span class="faq__icon" aria-hidden="true"></span></summary>
+            <div class="faq__body"><p>所有资料仅用于本项目，不外传、不复用；作品集展示一律脱敏；可签署保密协议；未经书面许可不对外展示任何过程稿。</p></div>
+          </details>
+          <details class="faq"><summary>修改轮次边界<span class="faq__icon" aria-hidden="true"></span></summary><div class="faq__body"><p>S 级 3 轮、A 级 2 轮、B 级 1 轮，均针对已确认方向内的调整；方向性推翻按新增工作量另行计费。每轮以书面汇总意见为准。</p></div></details>
+          <details class="faq"><summary>源文件交付范围<span class="faq__icon" aria-hidden="true"></span></summary><div class="faq__body"><p>交付 PPT 原生文件（可编辑）。三维工程文件（.blend / .aep）不默认交付，可另行约定；字体需甲方自行取得授权。</p></div></details>
+          <details class="faq"><summary>数据真实性原则<span class="faq__icon" aria-hidden="true"></span></summary><div class="faq__body"><p>不编造任何数据。所有图表数据由甲方或其 GIS 团队提供并确认，图表均标注来源与口径；涉及地图须使用带审图号的底图。</p></div></details>
+          <details class="faq"><summary>时间节点与资料清单<span class="faq__icon" aria-hidden="true"></span></summary><div class="faq__body"><p>最少预留 2 周；启动资料清单见右侧下载；资料不全则周期顺延，节点以书面确认为准。</p></div></details>
+        </div>
+        <aside class="process-grid__side">
+          <div class="kickoff-card">
+            <h3>项目启动资料清单</h3>
+            <p>一份 PDF，列出启动前需要准备的全部资料：基础数据、坐标与边界、既有文稿、评审要求。</p>
+            <!-- 真实 PDF：assets/docs/project_kickoff_checklist.pdf -->
+            <a class="btn btn--dark" id="kickoff-pdf" href="assets/docs/project_kickoff_checklist.pdf" download>
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v13M6.5 11l5.5 5.5L17.5 11"/><path d="M4 20h16"/></svg>下载资料清单 PDF
+            </a>
+            <p class="muted">PDF 约 1 页，A4；如需 Word 版可来信索取。</p>
+          </div>
+          <a class="btn btn--gold btn--block" href="#contact">发起诊断</a>
+        </aside>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =====================================================================
+     06｜发起诊断（深墨收尾，data-steps=1）
+     替换点：#contact-title / #contact-lead / #contact-tags / #contact-email / #wechat-qr / #footer
+====================================================================== -->
+<section class="chapter chapter--contact" id="contact" data-steps="1" data-step="0" aria-labelledby="contact-title">
+  <div class="stage">
+    <div class="layer-bg">
+      <img class="bg-img" src="assets/img/hero_poster.webp" alt="" width="1920" height="1080" loading="lazy" decoding="async">
+      <div class="bg-zoom bg-zoom--out">
+        <video muted loop playsinline preload="none" poster="assets/img/hero_poster.webp" aria-label="收尾三维地形静默背景（示例占位，待替换）" data-video="hero" data-play="view"><source src="assets/video/hero_loop.mp4" type="video/mp4"></video>
+      </div>
+      <div class="scrim scrim--contact" aria-hidden="true"></div>
+    </div>
+    <div class="layer-mark" aria-hidden="true">
+      <svg class="lock lock--contact" viewBox="0 0 200 200"><use href="#i-corners"/></svg>
+    </div>
+    <div class="layer-info">
+      <div class="contact__left">
+        <p class="eyebrow anim a-fade"><span class="eyebrow__num">06</span>发起诊断</p>
+        <h2 class="anim a-wipe" id="contact-title">把项目底牌交给我，<br>先做一次视觉诊断。</h2>
+        <p class="lead anim a-up" id="contact-lead">用 30 分钟，告诉你三件事：项目的决胜点在哪、现有材料的硬伤、建议的交付级别。</p>
+        <ul class="contact__tags anim-group" id="contact-tags" aria-label="服务对象">
+          <li class="anim a-up">规划设计院</li><li class="anim a-up">EOD 总包</li><li class="anim a-up">自然资源局 · 林草局</li><li class="anim a-up">高校课题组</li>
+        </ul>
+        <div class="contact__info" id="contact-info">
+          <div class="contact__row">
+            <span class="contact__k">邮箱</span>
+            <!-- 占位邮箱：替换为真实邮箱（同时替换 js/main.js 中的 CONTACT.email） -->
+            <a id="contact-email" href="mailto:wangli@example.com">wangli@example.com</a>
+            <button class="btn btn--ghost btn--xs" type="button" data-copy-email>复制邮箱</button>
+            <span class="contact__status" id="copy-status" role="status" aria-live="polite"></span>
+          </div>
+          <div class="contact__row">
+            <span class="contact__k">微信</span>
+            <span>扫码添加，备注“视觉诊断”</span>
+            <span class="tag tag--ph">占位 · 待替换</span>
+          </div>
+          <figure class="qr">
+            <img id="wechat-qr" src="assets/img/qr_wechat_placeholder.webp" width="600" height="600" alt="微信二维码占位图，待替换" loading="lazy" decoding="async">
+            <figcaption>微信二维码（占位·待替换）</figcaption>
+          </figure>
+        </div>
+      </div>
+      <div class="contact__right">
+        <form class="form" id="contact-form" novalidate>
+          <div class="form__head">
+            <h3>发起一次视觉诊断</h3>
+            <p>静态页面无后端：此表单不会提交到服务器。点击“发送”会调起你的邮件客户端并自动填入内容；也可复制邮箱自行联系。</p>
+          </div>
+          <div class="field"><label for="f-name">单位与称呼 <span aria-hidden="true">*</span></label><input id="f-name" name="name" type="text" required autocomplete="organization"></div>
+          <div class="field"><label for="f-mail">联系邮箱 <span aria-hidden="true">*</span></label><input id="f-mail" name="email" type="email" required autocomplete="email"></div>
+          <div class="field-row">
+            <div class="field"><label for="f-type">项目类型</label><select id="f-type" name="type"><option>实施方案</option><option>申报材料</option><option>汇报 PPT</option><option>竞赛</option><option>其他</option></select></div>
+            <div class="field"><label for="f-level">交付级别意向</label><select id="f-level" name="level"><option>待诊断</option><option>S 级 · 决胜高光定制</option><option>A 级 · 核心叙事与排版</option><option>B 级 · 全案标准落地</option></select></div>
+          </div>
+          <div class="field"><label for="f-brief">项目简述</label><textarea id="f-brief" name="brief" rows="4" placeholder="项目名称、评审场景、现有材料、期望时间节点"></textarea></div>
+          <div class="form__actions">
+            <button class="btn btn--gold" type="submit">通过邮件客户端发送</button>
+            <p class="form__note" id="form-note" role="status" aria-live="polite"></p>
+          </div>
+        </form>
+      </div>
+      <div class="contact__closing">
+        <p class="closing">松弛是沟通状态，极致是交付标准。</p>
+        <p class="closing__sub">作品已脱敏展示 · 不提供可编辑 PPT 源文件下载</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer" id="footer">
+  <div class="container site-footer__inner">
+    <p>© 2026 王莉｜空间规划视觉叙事</p>
+    <p>纯静态页面 · 无外部依赖 · <a href="#hero">回到顶部</a></p>
+  </div>
+</footer>
+
+<!-- =====================================================================
+     案例弹层（<dialog>）：由各舞台“展开详情”按钮打开
+====================================================================== -->
+<dialog class="dlg" id="dlg-s01" aria-labelledby="dlg-s01-title">
+  <div class="dlg__bar">
+    <span class="eyebrow"><span class="eyebrow__num">S-01</span>决胜高光定制</span>
+    <button class="dlg__close" type="button" data-close aria-label="关闭详情">×</button>
+  </div>
+  <div class="dlg__body">
+    <h3 id="dlg-s01-title">《黄河重点生态区·山西临汾历史遗留废弃矿山生态修复实施方案》</h3>
+    <p class="dlg__sub">开场与区位锁定 · 15 秒三维地球穿越云层 → 临汾矿区锁定</p>
+    <dl class="meta meta--row">
+      <div><dt>交付级别</dt><dd><span class="tag tag--s">S</span></dd></div>
+      <div><dt>我的角色</dt><dd>三维开场导演 / 区位动效 / 核心单页视觉</dd></div>
+      <div><dt>脱敏说明</dt><dd>画面为示例占位，不含真实坐标、边界与数据。</dd></div>
+    </dl>
+    <figure class="media media--16x9">
+      <!-- 替换：assets/video/s01_linfen_loop.mp4（15s，H.264，静音）；海报取首帧 -->
+      <video muted loop playsinline preload="none" poster="assets/img/s01_poster.webp" aria-label="S-01 开场动画：区位锁定示意（静音循环）" data-video="s01"><source src="assets/video/s01_linfen_loop.mp4" type="video/mp4"></video>
+      <figcaption>15 秒开场：三维地球穿越云层 → 临汾矿区锁定。区位四角准星收拢，边界描边。</figcaption>
+    </figure>
+    <div class="gallery gallery--2">
+      <figure class="media"><img src="assets/img/s01_page_01.webp" width="1920" height="1080" alt="S-01 核心单页一：区位分析页（示例占位）" loading="lazy" decoding="async"><figcaption>核心单页 01 · 区位分析</figcaption></figure>
+      <figure class="media"><img src="assets/img/s01_page_02.webp" width="1920" height="1080" alt="S-01 核心单页二：修复格局页（示例占位）" loading="lazy" decoding="async"><figcaption>核心单页 02 · 修复格局</figcaption></figure>
+    </div>
+    <p class="muted">完整交付含 4 张核心单页；此处展示 2 张高保真示例。</p>
+    <h4>动效分镜</h4>
+    <div class="scroll-x"><img src="assets/svg/s01_storyboard.svg" width="1200" height="700" alt="S-01 开场动画六格分镜：地球远景、穿越云层、逼近山西、临汾锁定、边界描边、落版标题" loading="lazy" decoding="async"></div>
+  </div>
+</dialog>
+
+<dialog class="dlg" id="dlg-s02" aria-labelledby="dlg-s02-title">
+  <div class="dlg__bar">
+    <span class="eyebrow"><span class="eyebrow__num">S-02</span>决胜高光定制</span>
+    <button class="dlg__close" type="button" data-close aria-label="关闭详情">×</button>
+  </div>
+  <div class="dlg__body">
+    <h3 id="dlg-s02-title">《内蒙古北方防沙带（包头市）历史遗留废弃矿山生态修复示范工程》</h3>
+    <p class="dlg__sub">三维沙盘与光效主视觉 · Blender DEM 地形沙盘、AE 光扫 / 云层、PPT 原生嵌入</p>
+    <dl class="meta meta--row">
+      <div><dt>交付级别</dt><dd><span class="tag tag--s">S</span></dd></div>
+      <div><dt>我的角色</dt><dd>Blender DEM 地形沙盘 / AE 光扫与云层 / PPT 原生嵌入视频</dd></div>
+      <div><dt>脱敏说明</dt><dd>沙盘为程序化地形示意，非真实高程。</dd></div>
+    </dl>
+    <figure class="media media--16x9">
+      <!-- 替换：assets/video/s02_baotou_loop.mp4（10–15s，H.264，静音） -->
+      <video muted loop playsinline preload="none" poster="assets/img/s02_poster.webp" aria-label="S-02 三维沙盘光效动画（静音循环）" data-video="s02"><source src="assets/video/s02_baotou_loop.mp4" type="video/mp4"></video>
+      <figcaption>10 秒沙盘光效：光扫掠过地形，云层投下阴影。</figcaption>
+    </figure>
+    <figure class="media">
+      <img src="assets/img/s02_sandbox.webp" width="2560" height="1440" alt="S-02 高精度三维沙盘图（示例占位）" loading="lazy" decoding="async">
+      <figcaption>高精度沙盘图 · 2560×1440</figcaption>
+    </figure>
+    <h4>前后对比</h4>
+    <div class="ba" data-ba>
+      <div class="ba__frame">
+        <img class="ba__img" src="assets/img/s02_after.webp" width="1920" height="1080" alt="S-02 沙盘主视觉完成稿（示例占位）" loading="lazy" decoding="async">
+        <div class="ba__before"><img class="ba__img" src="assets/img/s02_before.webp" width="1920" height="1080" alt="S-02 沙盘主视觉原始稿（示例占位）" loading="lazy" decoding="async"></div>
+        <div class="ba__handle" role="slider" tabindex="0" aria-label="前后对比滑块：左右方向键调整" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50"><span class="ba__grip" aria-hidden="true"></span></div>
+      </div>
+      <div class="ba__labels"><span>原始稿</span><span>完成稿</span></div>
+    </div>
+  </div>
+</dialog>
+
+<dialog class="dlg" id="dlg-a01" aria-labelledby="dlg-a01-title">
+  <div class="dlg__bar">
+    <span class="eyebrow"><span class="eyebrow__num">A-01</span>核心叙事与排版</span>
+    <button class="dlg__close" type="button" data-close aria-label="关闭详情">×</button>
+  </div>
+  <div class="dlg__body">
+    <h3 id="dlg-a01-title">《湖北长江荆江段及洪湖流域山水林田湖草沙一体化保护和修复项目》</h3>
+    <p class="dlg__sub">30 页核心汇报重构 · 逻辑主线 + 视觉 DNA + 图表</p>
+    <dl class="meta meta--row">
+      <div><dt>交付级别</dt><dd><span class="tag tag--a">A</span></dd></div>
+      <div><dt>我的角色</dt><dd>逻辑梳理 / 视觉 DNA 定调 / 30 页高保真重构 / 图表重构</dd></div>
+      <div><dt>脱敏说明</dt><dd>原稿截图与重构页均为示意。</dd></div>
+    </dl>
+    <h4>原稿 vs 重构页</h4>
+    <div class="ba" data-ba>
+      <div class="ba__frame">
+        <img class="ba__img" src="assets/img/a01_after.webp" width="1920" height="1080" alt="A-01 重构后的核心页（示例占位）" loading="lazy" decoding="async">
+        <div class="ba__before"><img class="ba__img" src="assets/img/a01_before.webp" width="1920" height="1080" alt="A-01 原稿截图（示例占位）" loading="lazy" decoding="async"></div>
+        <div class="ba__handle" role="slider" tabindex="0" aria-label="原稿与重构页对比滑块：左右方向键调整" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50"><span class="ba__grip" aria-hidden="true"></span></div>
+      </div>
+      <div class="ba__labels"><span>原稿</span><span>重构后</span></div>
+    </div>
+    <h4>核心页</h4>
+    <div class="gallery gallery--3">
+      <figure class="media"><img src="assets/img/a01_page_01.webp" width="1920" height="1080" alt="A-01 核心页一（示例占位）" loading="lazy" decoding="async"><figcaption>核心页 01</figcaption></figure>
+      <figure class="media"><img src="assets/img/a01_page_02.webp" width="1920" height="1080" alt="A-01 核心页二（示例占位）" loading="lazy" decoding="async"><figcaption>核心页 02</figcaption></figure>
+      <figure class="media"><img src="assets/img/a01_page_03.webp" width="1920" height="1080" alt="A-01 核心页三（示例占位）" loading="lazy" decoding="async"><figcaption>核心页 03</figcaption></figure>
+    </div>
+    <h4>逻辑主线</h4>
+    <div class="scroll-x"><img src="assets/svg/a01_logic_line.svg" width="1200" height="260" alt="A-01 逻辑主线：现状诊断、目标定位、总体格局、修复任务、实施时序、保障机制" loading="lazy" decoding="async"></div>
+  </div>
+</dialog>
+
+<dialog class="dlg" id="dlg-a02" aria-labelledby="dlg-a02-title">
+  <div class="dlg__bar">
+    <span class="eyebrow"><span class="eyebrow__num">A-02</span>核心叙事与排版</span>
+    <button class="dlg__close" type="button" data-close aria-label="关闭详情">×</button>
+  </div>
+  <div class="dlg__body">
+    <h3 id="dlg-a02-title">《贵州省南北盘江石漠化区山水林田湖草沙一体化保护和修复工程实施方案》</h3>
+    <p class="dlg__sub">视觉 DNA 与图表重构</p>
+    <dl class="meta meta--row">
+      <div><dt>交付级别</dt><dd><span class="tag tag--a">A</span></dd></div>
+      <div><dt>我的角色</dt><dd>视觉 DNA 定调 / 图表重构 / 核心页</dd></div>
+      <div><dt>脱敏说明</dt><dd>图表数值为示意，仅展示视觉差异。</dd></div>
+    </dl>
+    <figure class="media">
+      <img src="assets/img/a02_dna_board.webp" width="1920" height="1080" alt="A-02 视觉 DNA 板（示例占位）" loading="lazy" decoding="async">
+      <figcaption>视觉 DNA 板 · 色调 / 质感 / 形态 / 光影 / 透视 / 字体</figcaption>
+    </figure>
+    <h4>图表前后对比</h4>
+    <div class="gallery gallery--2">
+      <div class="ba" data-ba>
+        <div class="ba__frame ba__frame--16x10">
+          <img class="ba__img" src="assets/img/a02_chart01_after.webp" width="1600" height="900" alt="A-02 图表一重构后（示例占位）" loading="lazy" decoding="async">
+          <div class="ba__before"><img class="ba__img" src="assets/img/a02_chart01_before.webp" width="1600" height="900" alt="A-02 图表一原稿（示例占位）" loading="lazy" decoding="async"></div>
+          <div class="ba__handle" role="slider" tabindex="0" aria-label="图表一对比滑块：左右方向键调整" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50"><span class="ba__grip" aria-hidden="true"></span></div>
+        </div>
+        <div class="ba__labels"><span>原稿</span><span>重构后</span></div>
+      </div>
+      <div class="ba" data-ba>
+        <div class="ba__frame ba__frame--16x10">
+          <img class="ba__img" src="assets/img/a02_chart02_after.webp" width="1600" height="900" alt="A-02 图表二重构后（示例占位）" loading="lazy" decoding="async">
+          <div class="ba__before"><img class="ba__img" src="assets/img/a02_chart02_before.webp" width="1600" height="900" alt="A-02 图表二原稿（示例占位）" loading="lazy" decoding="async"></div>
+          <div class="ba__handle" role="slider" tabindex="0" aria-label="图表二对比滑块：左右方向键调整" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50"><span class="ba__grip" aria-hidden="true"></span></div>
+        </div>
+        <div class="ba__labels"><span>原稿</span><span>重构后</span></div>
+      </div>
+    </div>
+    <h4>核心页</h4>
+    <figure class="media media--16x9">
+      <img src="assets/img/a02_page_01.webp" width="1920" height="1080" alt="A-02 核心页（示例占位）" loading="lazy" decoding="async">
+      <figcaption>核心页 · 石漠化治理分区</figcaption>
+    </figure>
+  </div>
+</dialog>
+
+<dialog class="dlg" id="dlg-b01" aria-labelledby="dlg-b01-title">
+  <div class="dlg__bar">
+    <span class="eyebrow"><span class="eyebrow__num">B-01</span>全案标准落地</span>
+    <button class="dlg__close" type="button" data-close aria-label="关闭详情">×</button>
+  </div>
+  <div class="dlg__body">
+    <h3 id="dlg-b01-title">《山西省黄河重点生态区吕梁山西麓生态修复工程实施方案》</h3>
+    <p class="dlg__sub">全本 60 页标准装配 · 模板体系 + 批量排版 + 重点图表</p>
+    <dl class="meta meta--row">
+      <div><dt>交付级别</dt><dd><span class="tag tag--b">B</span></dd></div>
+      <div><dt>我的角色</dt><dd>模板体系 / 批量排版 / 重点图表美化 / 图文层级梳理</dd></div>
+      <div><dt>脱敏说明</dt><dd>页面拼图为版式示意。</dd></div>
+    </dl>
+    <figure class="media">
+      <img src="assets/img/b01_pages_grid.webp" width="2560" height="1440" alt="B-01 全本 60 页页面拼图（示例占位）" loading="lazy" decoding="async">
+      <figcaption>页面拼图 · 展示 6 张代表页</figcaption>
+    </figure>
+    <h4>表格规整前后</h4>
+    <div class="ba" data-ba>
+      <div class="ba__frame ba__frame--16x10">
+        <img class="ba__img" src="assets/img/b01_table_after.webp" width="1600" height="900" alt="B-01 表格规整后（示例占位）" loading="lazy" decoding="async">
+        <div class="ba__before"><img class="ba__img" src="assets/img/b01_table_before.webp" width="1600" height="900" alt="B-01 表格规整前（示例占位）" loading="lazy" decoding="async"></div>
+        <div class="ba__handle" role="slider" tabindex="0" aria-label="表格规整前后对比滑块：左右方向键调整" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50"><span class="ba__grip" aria-hidden="true"></span></div>
+      </div>
+      <div class="ba__labels"><span>规整前</span><span>规整后</span></div>
+    </div>
+    <h4>交付规范说明</h4>
+    <ul class="spec">
+      <li><strong>模板体系</strong>：封面 / 目录 / 章节页 / 内容页 / 图表页五类母版，统一字号、网格与配色。</li>
+      <li><strong>图表规范</strong>：同一指标同一颜色，单位、来源、口径三要素齐全。</li>
+      <li><strong>图文层级</strong>：标题一句话结论，正文不超过三行，图表配一句解读。</li>
+      <li><strong>交付形态</strong>：PPT 全本 + 模板体系 + 图表规范说明，可直接续排。</li>
+    </ul>
+  </div>
+</dialog>
+
+<script src="js/main.js"></script>
+</body>
+</html>
