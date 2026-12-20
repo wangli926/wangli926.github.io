@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260" role="img" aria-labelledby="ll-t ll-d">
+  <title id="ll-t">A-01 核心汇报逻辑主线示意</title>
+  <desc id="ll-d">三十页核心汇报的六段逻辑主线：现状诊断、目标定位、总体格局、修复任务、实施时序、保障机制。</desc>
+  <defs>
+    <style>
+      .n{font:600 12px "Roboto Mono",Consolas,"Courier New",monospace;fill:#C8A45C;letter-spacing:.04em}
+      .t{font:700 17px "Noto Sans SC","Source Han Sans SC","Microsoft YaHei",sans-serif;fill:#16211D}
+      .s{font:400 12px "Noto Sans SC","Source Han Sans SC","Microsoft YaHei",sans-serif;fill:rgba(22,33,29,.62)}
+      .p{font:400 11px "Roboto Mono",Consolas,"Courier New",monospace;fill:rgba(22,33,29,.45)}
+      .ln{stroke:#C8A45C;stroke-width:1.5}
+      .stem{stroke:rgba(22,33,29,.22);stroke-width:1}
+      .nd{fill:#F5F3EE;stroke:#1F4D3A;stroke-width:2}
+      .c{fill:#C8A45C}
+    </style>
+  </defs>
+  <rect width="1200" height="260" fill="#F5F3EE"/>
+  <text class="n" x="40" y="28" fill="#1F4D3A">A-01 · 30 页核心汇报逻辑主线 / LOGIC LINE</text>
+  <text class="p" x="1160" y="28" text-anchor="end">示例占位·待替换</text>
+
+  <line class="ln" x1="110" y1="130" x2="1090" y2="130"/>
+  <polygon class="c" points="1090,124 1102,130 1090,136"/>
+
+  <!-- 1 现状诊断（上） -->
+  <line class="stem" x1="110" y1="112" x2="110" y2="108"/>
+  <circle class="nd" cx="110" cy="130" r="7"/>
+  <text class="p" x="110" y="58" text-anchor="middle">P04 – P07</text>
+  <text class="s" x="110" y="80" text-anchor="middle">问题在哪里</text>
+  <text class="t" x="110" y="104" text-anchor="middle">现状诊断</text>
+
+  <!-- 2 目标定位（下） -->
+  <circle class="nd" cx="306" cy="130" r="7"/>
+  <text class="t" x="306" y="160" text-anchor="middle">目标定位</text>
+  <text class="s" x="306" y="182" text-anchor="middle">要解决到什么程度</text>
+  <text class="p" x="306" y="202" text-anchor="middle">P08 – P10</text>
+
+  <!-- 3 总体格局（上） -->
+  <circle class="nd" cx="502" cy="130" r="7"/>
+  <text class="p" x="502" y="58" text-anchor="middle">P11 – P14</text>
+  <text class="s" x="502" y="80" text-anchor="middle">空间结构怎么落</text>
+  <text class="t" x="502" y="104" text-anchor="middle">总体格局</text>
+
+  <!-- 4 修复任务（下） -->
+  <circle class="nd" cx="698" cy="130" r="7"/>
+  <text class="t" x="698" y="160" text-anchor="middle">修复任务</text>
+  <text class="s" x="698" y="182" text-anchor="middle">分区与工程措施</text>
+  <text class="p" x="698" y="202" text-anchor="middle">P15 – P22</text>
+
+  <!-- 5 实施时序（上） -->
+  <circle class="nd" cx="894" cy="130" r="7"/>
+  <text class="p" x="894" y="58" text-anchor="middle">P23 – P26</text>
+  <text class="s" x="894" y="80" text-anchor="middle">先做什么后做什么</text>
+  <text class="t" x="894" y="104" text-anchor="middle">实施时序</text>
+
+  <!-- 6 保障机制（下） -->
+  <circle class="nd" cx="1090" cy="130" r="7"/>
+  <text class="t" x="1090" y="160" text-anchor="middle">保障机制</text>
+  <text class="s" x="1090" y="182" text-anchor="middle">谁来管、怎么管</text>
+  <text class="p" x="1090" y="202" text-anchor="middle">P27 – P30</text>
+</svg>
