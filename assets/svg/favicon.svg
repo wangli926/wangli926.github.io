@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="WL 标识">
+  <rect width="64" height="64" rx="10" fill="#0E1512"/>
+  <path d="M14 16 L28 48 L34 48 L40 32 L46 48 L52 48 L52 16" fill="none" stroke="#EDEBE4" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="12" y="52" width="16" height="3" fill="#C8A45C"/>
+</svg>
