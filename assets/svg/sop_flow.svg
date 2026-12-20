@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="1200" height="220" role="img" aria-labelledby="sop-t sop-d">
+  <title id="sop-t">六步 SOP 流程图</title>
+  <desc id="sop-d">叙事重构、视觉DNA定调、GIS/Blender精准、AI换皮、后期缝合、PPT交付。</desc>
+  <defs>
+    <style>
+      .n{font:600 12px "Roboto Mono",Consolas,"Courier New",monospace;fill:#C8A45C;letter-spacing:.08em}
+      .t{font:700 17px "Noto Sans SC","Source Han Sans SC","Microsoft YaHei",sans-serif;fill:#16211D}
+      .s{font:400 12px "Noto Sans SC","Source Han Sans SC","Microsoft YaHei",sans-serif;fill:rgba(22,33,29,.62)}
+      .h{font:600 13px "Roboto Mono",Consolas,"Courier New",monospace;fill:#1F4D3A;letter-spacing:.12em}
+      .ln{stroke:rgba(22,33,29,.2);stroke-width:1}
+      .nd{fill:#F5F3EE;stroke:#C8A45C;stroke-width:2}
+      .ar{fill:#C8A45C}
+    </style>
+  </defs>
+  <rect width="1200" height="220" fill="#F5F3EE"/>
+  <text class="h" x="40" y="34">六步 SOP / WORKFLOW</text>
+  <text class="s" x="1160" y="34" text-anchor="end" opacity=".5">示例占位·待替换</text>
+  <line class="ln" x1="90" y1="92" x2="1110" y2="92"/>
+  <g>
+    <circle class="nd" cx="90" cy="92" r="7"/><text class="n" x="90" y="66" text-anchor="middle">01</text><text class="t" x="90" y="126" text-anchor="middle">叙事重构</text><text class="s" x="90" y="148" text-anchor="middle">先定评审要记住的一句话</text>
+    <circle class="nd" cx="294" cy="92" r="7"/><text class="n" x="294" y="66" text-anchor="middle">02</text><text class="t" x="294" y="126" text-anchor="middle">视觉DNA定调</text><text class="s" x="294" y="148" text-anchor="middle">六维一次定死</text>
+    <circle class="nd" cx="498" cy="92" r="7"/><text class="n" x="498" y="66" text-anchor="middle">03</text><text class="t" x="498" y="126" text-anchor="middle">GIS / Blender 精准</text><text class="s" x="498" y="148" text-anchor="middle">按数据重建，不凭感觉</text>
+    <circle class="nd" cx="702" cy="92" r="7"/><text class="n" x="702" y="66" text-anchor="middle">04</text><text class="t" x="702" y="126" text-anchor="middle">AI 换皮</text><text class="s" x="702" y="148" text-anchor="middle">批量生成一致风格变体</text>
+    <circle class="nd" cx="906" cy="92" r="7"/><text class="n" x="906" y="66" text-anchor="middle">05</text><text class="t" x="906" y="126" text-anchor="middle">后期缝合</text><text class="s" x="906" y="148" text-anchor="middle">光效、转场、节奏统一</text>
+    <circle class="nd" cx="1110" cy="92" r="7"/><text class="n" x="1110" y="66" text-anchor="middle">06</text><text class="t" x="1110" y="126" text-anchor="middle">PPT 交付</text><text class="s" x="1110" y="148" text-anchor="middle">原生可编辑，稳定播放</text>
+  </g>
+  <g class="ar">
+    <polygon points="176,87 186,92 176,97"/><polygon points="380,87 390,92 380,97"/><polygon points="584,87 594,92 584,97"/><polygon points="788,87 798,92 788,97"/><polygon points="992,87 1002,92 992,97"/>
+  </g>
+</svg>
