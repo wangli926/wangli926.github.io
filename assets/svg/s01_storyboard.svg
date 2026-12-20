@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" width="1200" height="700" role="img" aria-labelledby="sb-t sb-d">
+  <title id="sb-t">S-01 开场动画分镜示意</title>
+  <desc id="sb-d">15 秒三维地球穿越云层至临汾矿区锁定的六格分镜：地球远景、穿越云层、逼近山西、临汾锁定、边界描边、落版标题。</desc>
+  <defs>
+    <style>
+      .n{font:600 13px "Roboto Mono",Consolas,"Courier New",monospace;fill:#C8A45C}
+      .tc{font:400 11px "Roboto Mono",Consolas,"Courier New",monospace;fill:rgba(237,235,228,.55);letter-spacing:.04em}
+      .cap{font:700 16px "Noto Sans SC","Source Han Sans SC","Microsoft YaHei",sans-serif;fill:#EDEBE4}
+      .sub{font:400 12px "Noto Sans SC","Source Han Sans SC","Microsoft YaHei",sans-serif;fill:rgba(237,235,228,.6)}
+      .ph{font:400 11px "Noto Sans SC","Source Han Sans SC","Microsoft YaHei",sans-serif;fill:rgba(237,235,228,.32)}
+      .ln{fill:none;stroke:rgba(200,164,92,.75);stroke-width:1.4}
+      .ln2{fill:none;stroke:rgba(237,235,228,.32);stroke-width:1.2}
+      .ln3{fill:none;stroke:rgba(237,235,228,.14);stroke-width:1}
+      .fr{fill:#121B17;stroke:rgba(200,164,92,.3)}
+      .cl{fill:rgba(216,212,203,.2)}
+      .gold{fill:#C8A45C}
+    </style>
+  </defs>
+  <rect width="1200" height="700" fill="#0E1512"/>
+  <text class="n" x="40" y="30">S-01 · 开场动画分镜 / STORYBOARD · 15s</text>
+  <text class="ph" x="1160" y="30" text-anchor="end">示例占位·待替换</text>
+
+  <!-- 01 地球远景 -->
+  <rect class="fr" x="40" y="56" width="346" height="220"/>
+  <circle class="ln" cx="213" cy="166" r="72"/>
+  <ellipse class="ln2" cx="213" cy="166" rx="72" ry="24"/>
+  <ellipse class="ln2" cx="213" cy="166" rx="72" ry="50"/>
+  <ellipse class="ln2" cx="213" cy="166" rx="26" ry="72"/>
+  <ellipse class="ln2" cx="213" cy="166" rx="52" ry="72"/>
+  <circle class="ln" cx="245" cy="151" r="8"/>
+  <circle class="gold" cx="245" cy="151" r="2.5"/>
+  <text class="tc" x="60" y="80">EARTH · 35,786 KM</text>
+  <line class="ln3" x1="40" y1="288" x2="386" y2="288"/>
+  <text class="n" x="40" y="310">01</text>
+  <text class="tc" x="80" y="310">0:00 – 0:02.5</text>
+  <text class="cap" x="40" y="334">地球远景</text>
+  <text class="sub" x="40" y="354">从太空视角建立尺度，金色标点出华北。</text>
+
+  <!-- 02 穿越云层 -->
+  <rect class="fr" x="427" y="56" width="346" height="220"/>
+  <ellipse class="cl" cx="560" cy="186" rx="60" ry="18"/>
+  <ellipse class="cl" cx="640" cy="201" rx="70" ry="20"/>
+  <ellipse class="cl" cx="520" cy="136" rx="40" ry="12"/>
+  <ellipse class="cl" cx="680" cy="126" rx="45" ry="14"/>
+  <line class="ln2" x1="450" y1="106" x2="560" y2="106" opacity=".6"/>
+  <line class="ln2" x1="470" y1="121" x2="600" y2="121" opacity=".4"/>
+  <line class="ln2" x1="440" y1="216" x2="520" y2="216" opacity=".5"/>
+  <line class="ln" x1="600" y1="76" x2="600" y2="112"/>
+  <polygon class="gold" points="594,106 606,106 600,116"/>
+  <text class="tc" x="447" y="80">CLOUD DIVE</text>
+  <line class="ln3" x1="427" y1="288" x2="773" y2="288"/>
+  <text class="n" x="427" y="310">02</text>
+  <text class="tc" x="467" y="310">0:02.5 – 0:06</text>
+  <text class="cap" x="427" y="334">穿越云层</text>
+  <text class="sub" x="427" y="354">俯冲穿越云层，建立“抵达感”。</text>
+
+  <!-- 03 逼近山西 -->
+  <rect class="fr" x="814" y="56" width="346" height="220"/>
+  <rect class="ln2" x="867" y="91" width="240" height="150"/>
+  <rect class="ln2" x="907" y="116" width="160" height="100"/>
+  <rect class="fr" x="947" y="141" width="80" height="50"/>
+  <rect class="gold" x="947" y="141" width="80" height="50" opacity=".22"/>
+  <line class="ln" x1="927" y1="141" x2="907" y2="121"/>
+  <line class="ln" x1="927" y1="191" x2="907" y2="211"/>
+  <text class="tc" x="834" y="80">1:1,000,000 → 1:50,000</text>
+  <line class="ln3" x1="814" y1="288" x2="1160" y2="288"/>
+  <text class="n" x="814" y="310">03</text>
+  <text class="tc" x="854" y="310">0:06 – 0:09</text>
+  <text class="cap" x="814" y="334">逼近山西</text>
+  <text class="sub" x="814" y="354">三级比例尺递进，锁定省域范围。</text>
+
+  <!-- 04 临汾锁定 -->
+  <rect class="fr" x="40" y="386" width="346" height="220"/>
+  <path class="ln" d="M70 434 V416 H88"/>
+  <path class="ln" d="M338 416 H356 V434"/>
+  <path class="ln" d="M70 558 V576 H88"/>
+  <path class="ln" d="M338 576 H356 V558"/>
+  <circle class="ln" cx="213" cy="496" r="48"/>
+  <line class="ln2" x1="143" y1="496" x2="283" y2="496"/>
+  <line class="ln2" x1="213" y1="426" x2="213" y2="566"/>
+  <circle class="gold" cx="213" cy="496" r="4"/>
+  <text class="tc" x="60" y="410">LOCATION LOCK · LINFEN</text>
+  <line class="ln3" x1="40" y1="618" x2="386" y2="618"/>
+  <text class="n" x="40" y="640">04</text>
+  <text class="tc" x="80" y="640">0:09 – 0:11</text>
+  <text class="cap" x="40" y="664">临汾锁定</text>
+  <text class="sub" x="40" y="684">四角准星收拢，镜头锁定矿区。</text>
+
+  <!-- 05 边界描边 -->
+  <rect class="fr" x="427" y="386" width="346" height="220"/>
+  <polygon points="520,466 560,436 640,446 690,486 670,546 600,561 540,536 500,506" fill="rgba(31,77,58,.4)" stroke="#C8A45C" stroke-width="1.6" stroke-dasharray="6 4"/>
+  <polygon points="548,478 574,458 628,466 660,490 648,530 598,540 556,520" fill="none" class="ln2" opacity=".5"/>
+  <circle class="gold" cx="690" cy="486" r="3.5"/>
+  <text class="tc" x="447" y="410">BOUNDARY TRACE</text>
+  <line class="ln3" x1="427" y1="618" x2="773" y2="618"/>
+  <text class="n" x="427" y="640">05</text>
+  <text class="tc" x="467" y="640">0:11 – 0:13</text>
+  <text class="cap" x="427" y="664">边界描边</text>
+  <text class="sub" x="427" y="684">边界线沿甲方提供坐标描边发光。</text>
+
+  <!-- 06 落版标题 -->
+  <rect class="fr" x="814" y="386" width="346" height="220"/>
+  <rect x="854" y="416" width="266" height="150" fill="#0B110E" stroke="rgba(237,235,228,.32)"/>
+  <rect x="880" y="431" width="28" height="18" fill="none" stroke="#C8A45C" stroke-width="1.2"/>
+  <text class="n" x="884" y="444" font-size="10">WL</text>
+  <rect x="880" y="461" width="180" height="16" fill="#EDEBE4" opacity=".9"/>
+  <rect x="880" y="486" width="120" height="8" fill="#C8A45C" opacity=".85"/>
+  <rect class="gold" x="880" y="502" width="60" height="2"/>
+  <text class="tc" x="834" y="410">TITLE CARD</text>
+  <line class="ln3" x1="814" y1="618" x2="1160" y2="618"/>
+  <text class="n" x="814" y="640">06</text>
+  <text class="tc" x="854" y="640">0:13 – 0:15</text>
+  <text class="cap" x="814" y="664">落版标题</text>
+  <text class="sub" x="814" y="684">标题落版，无缝接入核心单页。</text>
+</svg>
